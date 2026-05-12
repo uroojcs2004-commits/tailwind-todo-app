@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="font-[poppins]">
+    <div class="bg-[#F1ECE6] w-full h-[70px] flex justify-center">
+      <img
+        id="img"
+        class="w-[230px] h-[60px] object-contain pt-[20px]"
+        src="./images/To-Do-Logo 1.png"
+        alt=""
+      />
+    </div>
+
+    <nav id="navbar">
+      <ul
+        class="flex flex-row bg-[#F3F3F3] h-[73px] font-semibold leading-none tracking-[5%] text-[#969696]"
+      >
+        <li class="w-[720px] flex justify-center items-center personal">
+          Personal
+        </li>
+        <li class="w-[720px] flex justify-center items-center professional">
+          Professional
+        </li>
+      </ul>
+    </nav>
+
+    <div class="flex justify-center items-center mt-[45px]">
+      <input
+        class="bg-[#F1ECE6] w-[900px] h-[78px] p-[20px] flex justify-center items-center rounded-l-[50px] outline-none userInput"
+        type="text"
+        placeholder="What do you need to do "
+      />
+
+      <button
+        class="bg-[#76B7CD] w-[140px] p-[10px] h-[78px] rounded-r-[50px] font-[poppins] font-semibold text-white tracking-[5%] addBtn"
+      >
+        ADD
+      </button>
+    </div>
+
+    <div class="bg-[#F1ECE6] w-[1040px] h-[589px] mx-auto mt-[50px] rounded-[50px] flex flex-col pl-[50px]">
+
+      <!-- <div class="flex items-center justify-between w-[945px] h-[88px] border-b-1 border-[#76B7CD]"> -->
+
+      <!-- <div class="flex items-center gap-3">
+            <input type="checkbox" class="w-[25px] h-[25px] rounded-full border-4 border-[#D98326] appearance-none">
+        <label class="font-[poppins] text-[32px] leading-[100%] tracking-[0%] font-normal text-[#C2C2C2] line-through" for="">Personal Work No.1</label>
+        </div>
+        
+        <img class="w-[15px] h-[20px]" src="./images/Vector.png" alt="">
+       </div>
+
+       <div class="flex items-center justify-between w-[945px] h-[88px] border-b-1 border-[#76B7CD]">
+
+        <div class="flex items-center gap-3">
+            <input type="checkbox" class="w-[25px] h-[25px] rounded-full border-4 border-[#737373] appearance-none">
+        <label class="font-[poppins] text-[32px] leading-[100%] tracking-[0%] font-normal" for="">Personal Work No.2</label>
+        </div>
+        
+        <img class="w-[15px] h-[20px]" src="./images/Vector.png" alt="">
+       </div>
+
+
+       <div class="flex items-center justify-between w-[945px] h-[88px] border-b-1 border-[#76B7CD]">
+
+        <div class="flex items-center gap-3">
+            <input type="checkbox" class="w-[25px] h-[25px] rounded-full border-4 border-[#737373] appearance-none">
+        <label class="font-[poppins] text-[32px] leading-[100%] tracking-[0%] font-normal" for="">Personal Work No.3</label>
+        </div>
+        
+        <img class="w-[15px] h-[20px]" src="./images/Vector.png" alt="">
+       </div>
+
+       <div class="flex items-center justify-between w-[945px] h-[88px] border-b-1 border-[#76B7CD]">
+
+        <div class="flex items-center gap-3">
+            <input type="checkbox" class="w-[25px] h-[25px] rounded-full border-4 border-[#D98326] appearance-none">
+        <label class="font-[poppins] text-[32px] leading-[100%] tracking-[0%] font-normal text-[#C2C2C2] line-through" for="">Personal Work No.4</label>
+        </div>
+        
+        <img class="w-[15px] h-[20px]" src="./images/Vector.png" alt="">
+       </div>
+
+
+       <div class="flex items-center justify-between w-[945px] h-[88px] border-b-1 border-[#76B7CD]">
+
+        <div class="flex items-center gap-3">
+            <input type="checkbox" class="w-[25px] h-[25px] rounded-full border-4 border-[#737373] appearance-none">
+        <label class="font-[poppins] text-[32px] leading-[100%] tracking-[0%] font-normal" for="">Personal Work No.5</label>
+        </div>
+        
+        <img class="w-[15px] h-[20px]" src="./images/Vector.png" alt="">
+       </div>
+        -->
+      <!-- clear all work  -->
+
+      <!-- TASKS -->
+      <div class="tasksBox flex flex-col gap-2 flex-1 overflow-y-auto"></div>
+      <!-- FOOTER -->
+      <div class="completed flex justify-end mt-auto cursor-pointer">
+        <img class="w-[25px] h-[30px]" src="./images/Vector (1).png" />
+        <p class="text-[24px] text-[#D98326]">clear completed</p>
+      </div>
+    </div>
+  </body>
+  <script src="./scripts.js"></script>
+</html>
